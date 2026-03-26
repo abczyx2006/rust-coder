@@ -1,0 +1,40 @@
+{
+  "name": "rust-coder",
+  "displayName": "rust-coder",
+  "version": "0.0.1",
+  "publisher": "abczyx2006",
+  "description": "extensions for rust",
+  "categories": [
+    "Extension Packs"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "extensionPack": [
+    "rust-lang.rust-analyzer",
+    "formulahendry.code-runner"
+  ],
+  "license": "LICENSE",
+  "markdown": "github",
+  "bugs": {
+    "url": "https://github.com/abczyx2006/rust-coder/issues",
+    "email": "abczyx2006@outlook.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abczyx2006/rust-coder"
+  },
+  "homepage": "https://github.com/abczyx2006/rust-coder/tree/main"
+}
